@@ -1,0 +1,12 @@
+name: LiskaLuk
+version: '1.0'
+main: sk.liska.luk.LiskaLuk
+api-version: '26.3'
+commands:
+  liskaluk:
+    description: Da vsetkym luk na 2 minuty
+    usage: /liskaluk
+    permission: liskaluk.use
+permissions:
+  liskaluk.use:
+    default: op
